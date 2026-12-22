@@ -1,0 +1,5 @@
+streamlit==1.45.0
+scikit-learn==1.6.1
+pandas>=2.0,<3
+joblib>=1.2
+matplotlib>=3.7
